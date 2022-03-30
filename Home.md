@@ -1,6 +1,6 @@
 ## Özel durumlar (birleşik sözcükler)
 > İlk heceden sonraki heceler ünsüzle başlar. Bitişik yazılan kelimelerde de bu kurala uyulur:
-> *ba-şöğ-ret-men, il-ko-kul, Ka-ra-os-ma-noğ-lu* vb.[^1]
+> *ba-şöğ-ret-men, il-ko-kul, Ka-ra-os-ma-noğ-lu* vb.[[(1)|ref1]]
 
 <table role="table">
   <tr><th></th><th style="text-align: center">A</th><th style="text-align: center">B</th></tr>
@@ -62,6 +62,6 @@ böylesi bir karmaşıklığı gereksiz kılmaktadır. O halde, bu birleşik sö
 işaretlenerek heceleme modülüne gönderilirse **B**’deki sonuç elde edilebilir.
 Bunun için küçük bir tablo kullanarak arama yapmak yeterli olacaktır.
 
-[^1]: TDK’nin ifadesi kendi verdiği örnekle çelişmektedir: *Karaosmanoğlu* örneğindeki durum ilk hece değil dördüncü hecede mevcuttur. Kendi tablomuzda da ilk heceyi aşan pek çok örnek vardır. 2015 yılından sonra ortaya çıktığı tahmin edilen bu muğlak heceleme kuralının kamuya açık bir gerekçesine ulaşılamamıştır.
+[ref1]: TDK’nin ifadesi kendi verdiği örnekle çelişmektedir: *Karaosmanoğlu* örneğindeki durum ilk hece değil dördüncü hecede mevcuttur. Kendi tablomuzda da ilk heceyi aşan pek çok örnek vardır. 2015 yılından sonra ortaya çıktığı tahmin edilen bu muğlak heceleme kuralının kamuya açık bir gerekçesine ulaşılamamıştır.
 
 [^2]: **A** sütunundaki gibi yapılan heceleme, birleşik sözcükteki birleşim noktası algısını bozar ve zamanla bunun birleşik sözcük olduğunu unutturur, birleşik sözcüklerin değeri ve üretilmesi gelecekte bilinmez olabilir.
