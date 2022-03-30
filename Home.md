@@ -1,6 +1,6 @@
 ## Özel durumlar (birleşik sözcükler)
 > İlk heceden sonraki heceler ünsüzle başlar. Bitişik yazılan kelimelerde de bu kurala uyulur:
-> *ba-şöğ-ret-men, il-ko-kul, Ka-ra-os-ma-noğ-lu* vb.[^4]
+> *ba-şöğ-ret-men, il-ko-kul, Ka-ra-os-ma-noğ-lu* vb.[^1]
 
 <table role="table">
   <tr><th></th><th style="text-align: center">A</th><th style="text-align: center">B</th></tr>
