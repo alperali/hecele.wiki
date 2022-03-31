@@ -1,4 +1,4 @@
-## Özel durumlar (birleşik sözcükler)
+
 > İlk heceden sonraki heceler ünsüzle başlar. Bitişik yazılan kelimelerde de bu kurala uyulur:
 > *ba-şöğ-ret-men, il-ko-kul, Ka-ra-os-ma-noğ-lu* vb.[^1]
 
